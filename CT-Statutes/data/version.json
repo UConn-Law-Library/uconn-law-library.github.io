@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "97aa512029233fc1d55a9e0d691850418cf348b29bd4210ad296dd5bd0ed209b",
+  "version": "2fa9666ea6cb7bc3a1148cf64e2d07d04e036d1a851bbd4e827923fa53954d28",
   "files": 146,
   "bytes": 201918293,
   "counts": {
@@ -13,18 +13,18 @@
   },
   "sources": {
     "statutes": {
-      "generated_at_utc": "2026-07-13T13:33:18Z"
+      "generated_at_utc": "2026-12-03T09:11:43Z"
     },
     "index": {
-      "generated": "2026-07-13",
+      "generated": "2026-12-03",
       "revised": "Revision of 1958, revised to January 1, 2025"
     },
     "infractions": {
-      "generated": "2026-07-13",
+      "generated": "2026-12-03",
       "effective": "October 1, 2025"
     },
     "supplement": {
-      "generated_at_utc": "2026-07-13T13:47:01Z",
+      "generated_at_utc": "2026-12-03T09:25:31Z",
       "supplement_year": 2026,
       "titles_url": "https://www.cga.ct.gov/2026/sup/titles.htm"
     }
